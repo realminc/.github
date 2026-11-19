@@ -1,4 +1,4 @@
-# Realm
+# Realm Inc.
 
 Realm is a research laboratory and engineering company. We work from first
 principles, publish the evidence, and turn difficult systems research into
