@@ -6,46 +6,49 @@ tools people can build with.
 
 ## Projects
 
-### [OA](https://github.com/realminc/oa) — One API, Open Architecture
+### [OA](https://github.com/realminc/oa) · One API, Open Architecture
 
-A GPU-first Rust library with native Python bindings for compute, ML, vision,
-audio, media, data, crypto, render, UI, and plot through one explicit Vulkan
-runtime. Rust defines the core API; Python runs on the same native runtime —
-no second implementation. OA 0.12.0 is a public development preview.
+A Rust library with native Python bindings for GPU compute, machine learning,
+vision, audio, media, data, cryptography, rendering, UI, and plotting. Rust and
+Python share one Vulkan runtime.
 
-- Rust crate: [`oarust`](https://crates.io/crates/oarust)
-- Release: [v0.12.0 development preview](https://github.com/realminc/oa/releases/tag/v0.12.0)
-- Source available under [BSL 1.1](https://github.com/realminc/oa/blob/main/LICENSE)
+* Rust crate [`oarust`](https://crates.io/crates/oarust)
+* Python package [`oapython`](https://pypi.org/project/oapython/)
+* [v0.17.0 development preview](https://github.com/realminc/oa/releases/tag/v0.17.0)
+* Source available under [BSL 1.1](https://github.com/realminc/oa/blob/main/LICENSE)
+
+### [OA SDK](https://github.com/realminc/oasdk)
+
+Runnable tutorials, examples, benchmarks, and validation workloads for OA. The
+SDK demonstrates how to build on the public OA API, including how to run custom
+GPU kernels through the same Vulkan runtime.
+
+* [v0.17.0 release](https://github.com/realminc/oasdk/releases/tag/v0.17.0)
+
+### [OADS](https://github.com/realminc/oads) · Open Architecture Datasets
+
+Dataset packs and loaders for OA in Rust and Python, covering images, audio,
+text, video, and tabular data. Loaders fetch packs on first use, verify their
+size and digest, and upload decoded samples to the GPU as `oa::Matrix` values.
+
+* Rust crate [`oadsrust`](https://crates.io/crates/oadsrust)
+* Python package [`oadspython`](https://pypi.org/project/oadspython/)
+* [v0.4.0 development preview](https://github.com/realminc/oads/releases/tag/v0.4.0)
 
 ### [VK](https://github.com/realminc/vk)
 
-MIT-licensed Rust Vulkan bindings with cached dispatch and an integrated
-allocator — the low-level building blocks for graphics, games, and GPU
-compute. The Cargo package is `vkrust`; the library namespace is `vk`.
+Rust Vulkan bindings with cached dispatch and an integrated allocator for
+graphics, games, and GPU compute. The Cargo package is `vkrust` and the library
+namespace is `vk`. Released under the MIT license.
 
-- Rust crate: [`vkrust`](https://crates.io/crates/vkrust)
-- API reference: [docs.rs/vkrust](https://docs.rs/vkrust/latest/vk/)
-
-### [OADS](https://github.com/realminc/oads) — Open Architecture Datasets
-
-Content-addressed dataset packs and loaders for OA — a
-TensorFlow-Datasets-style catalog in Rust with native Python bindings.
-Every pack records its exact bytes, SHAKE256-256 digest, and mirrors, is
-fetched on first use with resumable downloads, and decodes straight to
-`oa::Matrix` on the GPU. 23 loaders verified on real packs across image,
-audio, text, video, and tabular domains. OADS 0.2.0 is a public
-development preview.
-
-- Rust crate: [`oadsrust`](https://crates.io/crates/oadsrust)
-- Python package: [`oadspython`](https://pypi.org/project/oadspython/)
-- Release: [v0.2.0 development preview](https://github.com/realminc/oads/releases/tag/v0.2.0)
+* Rust crate [`vkrust`](https://crates.io/crates/vkrust)
+* API reference on [docs.rs](https://docs.rs/vkrust/latest/vk/)
 
 ## Links
 
-- Website — [realm.software](https://realm.software)
-- Developer documentation — [dev.realm.software](https://dev.realm.software)
-- crates.io — [oarust](https://crates.io/crates/oarust) · [vkrust](https://crates.io/crates/vkrust) · [oadsrust](https://crates.io/crates/oadsrust)
+* [Realm website](https://realm.software)
+* [Developer documentation](https://dev.realm.software)
 
----
+***
 
 Built to be verified.
