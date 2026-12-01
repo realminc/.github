@@ -46,8 +46,8 @@ namespace is `vk`. Released under the MIT license.
 
 ## Links
 
-* [Realm website](https://realm.software)
-* [Developer documentation](https://dev.realm.software)
+* [Realm website](https://realminc.github.io/landing/)
+* [Developer documentation](https://realminc.github.io/developer/)
 
 ***
 
