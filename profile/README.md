@@ -15,7 +15,7 @@ Python share one Vulkan runtime.
 * Rust crate [`oarust`](https://crates.io/crates/oarust)
 * Python package [`oapython`](https://pypi.org/project/oapython/)
 * [v0.17.0 development preview](https://github.com/realminc/oa/releases/tag/v0.17.0)
-* Source available under [BSL 1.1](https://github.com/realminc/oa/blob/main/LICENSE)
+* OA v0.20.0 and later are licensed under [Apache License 2.0](https://realminc.github.io/landing/oa-license.txt). See the [third-party notices](https://realminc.github.io/landing/oa-notice.md).
 
 ### [OA SDK](https://github.com/realminc/oasdk)
 
