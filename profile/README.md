@@ -14,7 +14,7 @@ Python share one Vulkan runtime.
 
 * Rust crate [`oarust`](https://crates.io/crates/oarust)
 * Python package [`oapython`](https://pypi.org/project/oapython/)
-* [v0.17.0 development preview](https://github.com/realminc/oa/releases/tag/v0.17.0)
+* [v0.20.0 source](https://github.com/realminc/oa/tree/v0.20.0)
 * OA v0.20.0 and later are licensed under [Apache License 2.0](https://realminc.github.io/landing/oa-license.txt). See the [third-party notices](https://realminc.github.io/landing/oa-notice.md).
 
 ### [OA SDK](https://github.com/realminc/oasdk)
@@ -33,7 +33,7 @@ size and digest, and upload decoded samples to the GPU as `oa::Matrix` values.
 
 * Rust crate [`oadsrust`](https://crates.io/crates/oadsrust)
 * Python package [`oadspython`](https://pypi.org/project/oadspython/)
-* [v0.4.0 development preview](https://github.com/realminc/oads/releases/tag/v0.4.0)
+* [v0.6.0 release](https://github.com/realminc/oads/releases/tag/v0.6.0)
 
 ### [VK](https://github.com/realminc/vk)
 
