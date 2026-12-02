@@ -23,7 +23,7 @@ Runnable tutorials, examples, benchmarks, and validation workloads for OA. The
 SDK demonstrates how to build on the public OA API, including how to run custom
 GPU kernels through the same Vulkan runtime.
 
-* [v0.17.0 release](https://github.com/realminc/oasdk/releases/tag/v0.17.0)
+* [v0.21.0 release](https://github.com/realminc/oasdk/releases/tag/v0.21.0)
 
 ### [OADS](https://github.com/realminc/oads) · Open Architecture Datasets
 
