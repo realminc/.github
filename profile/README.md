@@ -14,8 +14,9 @@ Python share one Vulkan runtime.
 
 * Rust crate [`oarust`](https://crates.io/crates/oarust)
 * Python package [`oapython`](https://pypi.org/project/oapython/)
+* [OA documentation](https://dev.realm.ws/oa)
 * [v0.20.0 source](https://github.com/realminc/oa/tree/v0.20.0)
-* OA v0.20.0 and later are licensed under [Apache License 2.0](https://realminc.github.io/landing/oa-license.txt). See the [third-party notices](https://realminc.github.io/landing/oa-notice.md).
+* OA v0.20.0 and later are licensed under [Apache License 2.0](https://realm.ws/oa-license.txt). See the [third-party notices](https://realm.ws/oa-notice.md).
 
 ### [OA SDK](https://github.com/realminc/oasdk)
 
@@ -23,6 +24,7 @@ Runnable tutorials, examples, benchmarks, and validation workloads for OA. The
 SDK demonstrates how to build on the public OA API, including how to run custom
 GPU kernels through the same Vulkan runtime.
 
+* [SDK documentation](https://dev.realm.ws/oa/reference/sdk)
 * [v0.21.0 release](https://github.com/realminc/oasdk/releases/tag/v0.21.0)
 
 ### [OADS](https://github.com/realminc/oads) · Open Architecture Datasets
@@ -33,6 +35,7 @@ size and digest, and upload decoded samples to the GPU as `oa::Matrix` values.
 
 * Rust crate [`oadsrust`](https://crates.io/crates/oadsrust)
 * Python package [`oadspython`](https://pypi.org/project/oadspython/)
+* [OADS documentation](https://dev.realm.ws/oads)
 * [v0.6.0 release](https://github.com/realminc/oads/releases/tag/v0.6.0)
 
 ### [VK](https://github.com/realminc/vk)
@@ -42,12 +45,13 @@ graphics, games, and GPU compute. The Cargo package is `vkrust` and the library
 namespace is `vk`. Released under the MIT license.
 
 * Rust crate [`vkrust`](https://crates.io/crates/vkrust)
+* [VK documentation](https://dev.realm.ws/vk)
 * API reference on [docs.rs](https://docs.rs/vkrust/latest/vk/)
 
 ## Links
 
-* [Realm website](https://realminc.github.io/landing/)
-* [Developer documentation](https://realminc.github.io/developer/)
+* [Realm website](https://realm.ws/)
+* [Developer documentation](https://dev.realm.ws/)
 
 ***
 
