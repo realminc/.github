@@ -18,6 +18,16 @@ Python share one Vulkan runtime.
 * [v0.20.0 source](https://github.com/realminc/oa/tree/v0.20.0)
 * OA v0.20.0 and later are licensed under [Apache License 2.0](https://realm.ws/oa-license.txt). See the [third-party notices](https://realm.ws/oa-notice.md).
 
+### [ALM](https://github.com/realminc/alm)
+
+On-device audio model training, local Vulkan GPU enhancement, and Studio
+tooling built on OA. Ships a native cross-platform runtime (`alm`), 48 kHz
+speech denoising weights, and a local-first Studio interface. Released under
+the [Apache License 2.0](https://github.com/realminc/alm/blob/main/LICENSE).
+
+* [ALM Studio](https://alm.realm.ws/)
+* [v0.10.0 release](https://github.com/realminc/alm/releases/tag/v0.10.0)
+
 ### [OA SDK](https://github.com/realminc/oasdk)
 
 Runnable tutorials, examples, benchmarks, and validation workloads for OA. The
@@ -52,6 +62,7 @@ namespace is `vk`. Released under the MIT license.
 
 * [Realm website](https://realm.ws/)
 * [Developer documentation](https://dev.realm.ws/)
+* [ALM Studio](https://alm.realm.ws/)
 
 ***
 
